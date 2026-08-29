@@ -13,7 +13,7 @@
 
 ---
 
-# 🛠 Tech Stack
+# 🛠 Tech Stacks
 
 <p align="center">
 
