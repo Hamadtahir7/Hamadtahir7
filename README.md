@@ -8,7 +8,7 @@
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" />
 </h1>
 
-<h3 align="center">Full Stack Developer · Backend Engineering · Software Engineering Student</h3>
+<h3 align="center">Full Stack Developer ·  Software Engineering Student</h3>
 
 <p align="center">
   <a href="https://github.com/Hamadtahir7">
