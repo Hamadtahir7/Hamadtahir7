@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">
-  Hi, I'm Hamad Tahir
+  Salam, I'm Hamad Tahir
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" />
 </h1>
 
